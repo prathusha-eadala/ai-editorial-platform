@@ -37,11 +37,9 @@ dev = [
     "pytest-asyncio>=1.0.0",
     "pytest-cov>=6.2.1",
     "pytest-httpx>=0.35.0",
-
     "ruff>=0.12.2",
     "black>=25.1.0",
     "mypy>=1.16.1",
-
     "bandit>=1.8.5",
     "pre-commit>=4.2.0",
 ]
