@@ -1,10 +1,10 @@
-"""
-Pytest configuration.
-"""
+from __future__ import annotations
 
-import sys
-from pathlib import Path
+import pytest
 
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
+from tests.builders.article_builder import ArticleBuilder
 
-sys.path.insert(0, str(PROJECT_ROOT))
+
+@pytest.fixture
+def article_builder() -> ArticleBuilder:
+    return ArticleBuilder()
